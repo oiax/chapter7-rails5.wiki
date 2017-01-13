@@ -49,3 +49,14 @@ Database 'db/test.sqlite3' already exists
 Creating members...
 Creating articles...
 ```
+
+## Remove deprecation warnings
+
+```text
+$ bin/rake db:test
+```
+
+```text
+DEPRECATION WARNING: `config.serve_static_files` is deprecated and will be removed in Rails 5.1.
+Please use `config.public_file_server.enabled = true` instead.
+```

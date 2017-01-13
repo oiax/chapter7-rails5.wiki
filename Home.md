@@ -60,3 +60,15 @@ $ bin/rake db:test
 DEPRECATION WARNING: `config.serve_static_files` is deprecated and will be removed in Rails 5.1.
 Please use `config.public_file_server.enabled = true` instead.
 ```
+
+```text
+$ rak serve_static_files
+```
+
+```text
+config/environments/test.rb
+  16|  config.serve_static_files   = true
+
+config/environments/production.rb
+  25|  config.serve_static_files = ENV['RAILS_SERVE_STATIC_FILES'].present?
+```

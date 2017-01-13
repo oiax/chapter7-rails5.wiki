@@ -94,3 +94,13 @@ config.public_file_server.headers = { 'Cache-Control' => 'public, max-age=3600' 
 DEPRECATION WARNING: Using a dynamic :action segment in a route is deprecated 
 and will be removed in Rails 5.1.
 ```
+
+### Using a dynamic :action segment in a route is deprecated
+
+`config/routesr.b`
+
+```ruby
+  1.upto(19) do |n|
+    get "lesson/step#{n}(/:name)" => "lesson#step#{n}"
+  end
+```

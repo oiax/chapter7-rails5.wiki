@@ -104,3 +104,14 @@ and will be removed in Rails 5.1.
     get "lesson/step#{n}(/:name)" => "lesson#step#{n}"
   end
 ```
+
+### ActiveRecord::Base.raise_in_transactional_callbacks= is deprecated
+
+`config/application.rb`
+
+Remove this line:
+
+```ruby
+    config.active_record.raise_in_transactional_callbacks = true
+```
+

@@ -52,8 +52,10 @@ Creating articles...
 
 ## Remove deprecation warnings
 
+### `config.serve_static_files` is deprecated
+
 ```text
-$ bin/rake db:test
+$ bin/rails test test/models/member_test.rb
 ```
 
 ```text
@@ -72,3 +74,17 @@ config/environments/test.rb
 config/environments/production.rb
   25|  config.serve_static_files = ENV['RAILS_SERVE_STATIC_FILES'].present?
 ```
+
+### `config.static_cache_control` is deprecated
+
+```text
+DEPRECATION WARNING: `config.static_cache_control` is deprecated and will be removed in Rails 5.1.
+Please use
+`config.public_file_server.headers = { 'Cache-Control' => 'public, max-age=3600' }`
+instead.
+```
+
+```text
+config.public_file_server.headers = { 'Cache-Control' => 'public, max-age=3600' }
+```
+

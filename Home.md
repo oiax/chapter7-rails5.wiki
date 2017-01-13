@@ -32,7 +32,6 @@ $ bin/rake db:setup
 ```
 
 ```text
-kuroda@sigma% bin/rake db:setup                                                        [~/edu/oiax/2017_chukyu/chapter7]
 Database 'db/development.sqlite3' already exists
 Database 'db/test.sqlite3' already exists
 -- create_table("articles", {:force=>:cascade})

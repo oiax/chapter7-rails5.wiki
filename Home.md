@@ -88,3 +88,9 @@ instead.
 config.public_file_server.headers = { 'Cache-Control' => 'public, max-age=3600' }
 ```
 
+### Using a dynamic :action segment in a route is deprecated
+
+```text
+DEPRECATION WARNING: Using a dynamic :action segment in a route is deprecated 
+and will be removed in Rails 5.1.
+```

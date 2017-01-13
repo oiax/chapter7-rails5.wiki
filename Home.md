@@ -115,3 +115,9 @@ Remove this line:
     config.active_record.raise_in_transactional_callbacks = true
 ```
 
+### positional arguments in functional tests
+
+```
+DEPRECATION WARNING: Using positional arguments in functional tests has been deprecated,
+in favor of keyword arguments, and will be removed in Rails 5.1.
+```
